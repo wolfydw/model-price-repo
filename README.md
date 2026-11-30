@@ -20,6 +20,13 @@ The existing native provider selection, complete-card updates, aliases and GPT p
 
 ## Publish and verify
 
+On 2026-11-30, ydw.cool restored Gemini 4 Argon and Carbon to the Google Cloud
+standard rates of 4 / 20 / 0.20 USD per million input / output / cache-read
+tokens before group multipliers. The expired-promotion rule replaces matching
+old rates in the standard, Priority, Batch and Flex tiers while LiteLLM catches
+up. A later upstream value takes precedence when it differs from the old rate.
+[Google Cloud pricing](https://cloud.google.com/model-garden/pricing#gemini-4)
+
 GPT-6.2 input / output / cache-read prices prefer the native OpenAI cards:
 Sol is 2 / 10 / 0.1 and Astra is 8 / 40 / 0.4 USD per million tokens,
 without group multipliers. The initial relay quotes are no longer used.

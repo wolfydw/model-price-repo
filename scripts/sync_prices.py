@@ -328,6 +328,18 @@ def fill_cache_1hr_pricing(data: dict, config: dict) -> int:
     return count
 
 
+def restore_expired_promotional_prices(data: dict, promotions: list) -> None:
+    """Restore known promotional rates while accepting subsequent upstream prices."""
+    for promotion in promotions:
+        for model in promotion["models"]:
+            card = data.get(model)
+            if not isinstance(card, dict):
+                continue
+            for field, (promotional, standard) in promotion["prices"].items():
+                if card.get(field) == promotional:
+                    card[field] = standard
+
+
 # ---------------------------------------------------------------------------
 # Output
 # ---------------------------------------------------------------------------
@@ -462,6 +474,8 @@ def main() -> None:
     excluded_count = remove_excluded_model_fields(
         merged, config.get("excluded_model_fields", {})
     )
+
+    restore_expired_promotional_prices(merged, config.get("expired_promotional_prices", []))
 
     if args.official_config:
         from official_prices import Fetcher, apply_official_prices

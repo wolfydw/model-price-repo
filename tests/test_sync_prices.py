@@ -179,13 +179,19 @@ class GeminiPricingTests(unittest.TestCase):
     def test_sync_publishes_matching_hash_and_is_idempotent(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            # Keep unrelated custom-model aliases out of this two-model fixture.
             config = copy.deepcopy(self.config)
             config["aliases"] = {"gemini-4-argon": config["aliases"]["gemini-4-argon"]}
             config["custom_models"] = {}
             (root / "config.json").write_text(json.dumps(config), encoding="utf-8")
+            promotion = config["expired_promotional_prices"][0]
+            old_prices = {key: old for key, (old, _) in promotion["prices"].items()}
+            standard_prices = {key: standard for key, (_, standard) in promotion["prices"].items()}
+            discounted = {**self.source, **old_prices}
+            restored = {**self.source, **standard_prices}
             upstream = {
-                "gemini/gemini-4-argon": copy.deepcopy(self.source),
+                "gemini/gemini-4-argon": copy.deepcopy(discounted),
+                "gemini/gemini-4-carbon": copy.deepcopy(discounted),
+                "gemini/gemini-4-hydrogen": copy.deepcopy(discounted),
                 "vertex_ai/gemini-4-argon": {"input_cost_per_token": 99e-6},
             }
             arguments = ["sync_prices.py", "--repo-root", temporary]
@@ -197,8 +203,9 @@ class GeminiPricingTests(unittest.TestCase):
                 hash_file = root / self.config["hash_file"]
                 first = output.read_bytes()
                 published = json.loads(first)
-                self.assertEqual(self.source, published["gemini/gemini-4-argon"])
-                self.assertEqual(self.source, published["gemini-4-argon"])
+                for model in promotion["models"]:
+                    self.assertEqual(restored, published[model])
+                self.assertEqual(discounted, published["gemini-4-hydrogen"])
                 self.assertNotIn("vertex_ai/gemini-4-argon", published)
                 self.assertEqual(hashlib.sha256(first).hexdigest(), hash_file.read_text().strip())
                 with patch.object(sync_prices, "write_output", wraps=sync_prices.write_output) as write:
@@ -206,6 +213,15 @@ class GeminiPricingTests(unittest.TestCase):
                 self.assertEqual(first, output.read_bytes())
                 self.assertEqual(hash_file.read_text().strip(), write.call_args.args[-1])
                 report.assert_any_call("CHANGED=false")
+
+                newer = {**restored, "input_cost_per_token": 4.5e-6}
+                del newer["output_cost_per_reasoning_token"]
+                upstream["gemini/gemini-4-argon"] = newer
+                sync_prices.main()
+                updated = json.loads(output.read_bytes())
+                self.assertEqual(newer, updated["gemini/gemini-4-argon"])
+                self.assertEqual(newer, updated["gemini-4-argon"])
+                self.assertEqual(restored, updated["gemini-4-carbon"])
 
 
 class XaiPricingTests(unittest.TestCase):
