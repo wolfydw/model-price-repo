@@ -41,6 +41,9 @@ def validate(policy):
             value = Decimal(str(spec[field]))
             if not value.is_finite() or value < 0:
                 raise ValueError('Invalid manual price: ' + model)
+        for field in ('source', 'updated_on'):
+            if field in spec and (not isinstance(spec[field], str) or not spec[field].strip()):
+                raise ValueError('Invalid per-model source metadata: ' + model)
         for target in spec['targets']:
             if target in targets or not managed(target, {}, policy):
                 raise ValueError('Duplicate or unmanaged manual target: ' + target)
@@ -75,7 +78,8 @@ def apply_manual_prices(data, policy):
                          for field in FIELDS if field in spec})
             card.update(mode='chat', litellm_provider=spec['provider'], currency='USD',
                         pricing_source={'policy': POLICY, 'project': 'owner_manual',
-                                        'source': policy['source'], 'updated_on': policy['updated_on'],
+                                        'source': spec.get('source', policy['source']),
+                                        'updated_on': spec.get('updated_on', policy['updated_on']),
                                         'model': model, 'source_unit': policy['unit']})
             data[target] = card
     return data

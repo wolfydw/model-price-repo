@@ -27,7 +27,11 @@ class ManualPricingTests(unittest.TestCase):
                     'glm-5.3': (8,28,8,2), 'glm-5.3-flash': (.8,2.8,.8,.23),
                     'hy3': (1,4,1,.25), 'hy4': (6,18,6,.3),
                     'minimax-m3': (2.1,8.4,2.1,.42), 'kimi-k3-1': (20,100,20,2),
-                    'kimi-k3.1-pro': (13,68,13,1.3)}
+                    'kimi-k3.1-pro': (13,68,13,1.3),
+                    'kimi-k2.6': (6.5,27,0,1.3), 'kimi-k2.7-code': (6.5,27,0,1.3),
+                    'kimi-k2.7-code-highspeed': (6.5,27,0,1.3),
+                    'kimi-k3': (20,100,2,2),
+                    'kimi-k3.1-pro-highspeed': (13,68,13,1.3)}
         self.assertEqual(set(expected), set(self.policy['models']))
         data = {'deepseek-v4-flash': {'pricing_rules': {'stale': True},
                 'input_cost_per_token_priority': 99, 'max_input_tokens': 1000000}}
@@ -42,9 +46,23 @@ class ManualPricingTests(unittest.TestCase):
                 self.assertNotIn('input_cost_per_token_priority', data[target])
                 self.assertEqual(manual.POLICY, data[target]['pricing_source']['policy'])
         self.assertEqual(26e-6, data['kimi-k3.1-pro']['cache_creation_input_token_cost_above_1hr'])
-        self.assertIn('kimi-k3', data)
-        self.assertEqual('frozen_pending_owner_manual', data['kimi-k3']['pricing_source']['policy'])
+        self.assertEqual(manual.POLICY, data['kimi-k3']['pricing_source']['policy'])
         self.assertEqual(1000000, data['deepseek-v4-flash']['max_input_tokens'])
+        self.assertEqual(2e-6, data['kimi-k3']['cache_creation_input_token_cost_above_1hr'])
+        self.assertEqual(26e-6, data['kimi-k3.1-pro-highspeed']['cache_creation_input_token_cost_above_1hr'])
+
+    def test_tnt_kimi_source_metadata_is_scoped_to_six_models(self):
+        data = {}
+        manual.apply_manual_prices(data, self.policy)
+        source = 'Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04'
+        models = {'kimi-k2.6', 'kimi-k2.7-code', 'kimi-k2.7-code-highspeed', 'kimi-k3',
+                  'kimi-k3.1-pro', 'kimi-k3.1-pro-highspeed'}
+        for model in models:
+            for target in self.policy['models'][model]['targets']:
+                self.assertEqual(source, data[target]['pricing_source']['source'])
+                self.assertEqual('2026-12-04', data[target]['pricing_source']['updated_on'])
+        self.assertEqual('2026-11-15', data['deepseek-v4-flash']['pricing_source']['updated_on'])
+        self.assertEqual('2026-11-15', data['kimi-k2.5']['pricing_source']['frozen_on'])
 
     def test_frozen_models_and_overseas_cards_are_preserved(self):
         foreign = {'input_cost_per_token': 123e-6, 'litellm_provider': 'openai'}

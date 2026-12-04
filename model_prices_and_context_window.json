@@ -17072,19 +17072,24 @@
     "supports_vision": true
   },
   "kimi-k2.6": {
-    "cache_read_input_token_cost": 1.6e-07,
-    "input_cost_per_token": 9.5e-07,
+    "cache_creation_input_token_cost": 0.0,
+    "cache_creation_input_token_cost_above_1hr": 0.0,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 6.5e-06,
     "litellm_provider": "moonshot",
     "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "max_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 4e-06,
+    "output_cost_per_token": 2.7e-05,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": null,
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "kimi-k2.6",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     },
     "source": "https://platform.kimi.ai/docs/pricing/chat-k26",
     "supports_function_calling": true,
@@ -17095,19 +17100,23 @@
     "supports_vision": true
   },
   "kimi-k2.7-code": {
-    "cache_read_input_token_cost": 1.9e-07,
-    "input_cost_per_token": 9.5e-07,
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 6.5e-06,
     "litellm_provider": "moonshot",
     "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "max_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 4e-06,
+    "output_cost_per_token": 2.7e-05,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": null,
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "kimi-k2.7-code",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     },
     "source": "https://platform.kimi.ai/docs/pricing/chat-k27-code",
     "supports_function_calling": true,
@@ -17118,9 +17127,26 @@
     "supports_video_input": true,
     "supports_vision": true
   },
+  "kimi-k2.7-code-highspeed": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 6.5e-06,
+    "litellm_provider": "moonshot",
+    "mode": "chat",
+    "output_cost_per_token": 2.7e-05,
+    "pricing_source": {
+      "model": "kimi-k2.7-code-highspeed",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
+    }
+  },
   "kimi-k3": {
-    "cache_creation_input_token_cost": 2e-05,
-    "cache_creation_input_token_cost_above_1hr": 4e-05,
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 2e-06,
     "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
     "input_cost_per_token": 2e-05,
@@ -17131,17 +17157,12 @@
     "mode": "chat",
     "output_cost_per_token": 0.0001,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": {
-        "policy": "official_cny_numeric_as_usd_no_fx",
-        "project": "official",
-        "published_currency": "USD",
-        "sha256": "ad2616ec6f3d647e5b353b638de8c461e3c5c1bd4b2f97c9b052abb2af6f5f47",
-        "source": "https://platform.kimi.com/docs/pricing/chat.md",
-        "source_currency": "CNY"
-      },
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "kimi-k3",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     },
     "reasoning_effort_levels": [
       "low",
@@ -17186,9 +17207,27 @@
       "model": "kimi-k3.1-pro",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-04"
+    }
+  },
+  "kimi-k3.1-pro-highspeed": {
+    "cache_creation_input_token_cost": 1.3e-05,
+    "cache_creation_input_token_cost_above_1hr": 2.6e-05,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 1.3e-05,
+    "litellm_provider": "moonshot",
+    "mode": "chat",
+    "output_cost_per_token": 6.8e-05,
+    "pricing_source": {
+      "model": "kimi-k3.1-pro-highspeed",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     }
   },
   "learnlm-1.5-pro-experimental": {
@@ -17588,19 +17627,24 @@
     "supports_vision": true
   },
   "moonshot/kimi-k2.6": {
-    "cache_read_input_token_cost": 1.6e-07,
-    "input_cost_per_token": 9.5e-07,
+    "cache_creation_input_token_cost": 0.0,
+    "cache_creation_input_token_cost_above_1hr": 0.0,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 6.5e-06,
     "litellm_provider": "moonshot",
     "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "max_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 4e-06,
+    "output_cost_per_token": 2.7e-05,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": null,
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "kimi-k2.6",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     },
     "source": "https://platform.kimi.ai/docs/pricing/chat-k26",
     "supports_function_calling": true,
@@ -17611,19 +17655,23 @@
     "supports_vision": true
   },
   "moonshot/kimi-k2.7-code": {
-    "cache_read_input_token_cost": 1.9e-07,
-    "input_cost_per_token": 9.5e-07,
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 6.5e-06,
     "litellm_provider": "moonshot",
     "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "max_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 4e-06,
+    "output_cost_per_token": 2.7e-05,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": null,
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "kimi-k2.7-code",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     },
     "source": "https://platform.kimi.ai/docs/pricing/chat-k27-code",
     "supports_function_calling": true,
@@ -17634,9 +17682,26 @@
     "supports_video_input": true,
     "supports_vision": true
   },
+  "moonshot/kimi-k2.7-code-highspeed": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 6.5e-06,
+    "litellm_provider": "moonshot",
+    "mode": "chat",
+    "output_cost_per_token": 2.7e-05,
+    "pricing_source": {
+      "model": "kimi-k2.7-code-highspeed",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
+    }
+  },
   "moonshot/kimi-k3": {
-    "cache_creation_input_token_cost": 2e-05,
-    "cache_creation_input_token_cost_above_1hr": 4e-05,
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 2e-06,
     "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
     "input_cost_per_token": 2e-05,
@@ -17647,17 +17712,12 @@
     "mode": "chat",
     "output_cost_per_token": 0.0001,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": {
-        "policy": "official_cny_numeric_as_usd_no_fx",
-        "project": "official",
-        "published_currency": "USD",
-        "sha256": "ad2616ec6f3d647e5b353b638de8c461e3c5c1bd4b2f97c9b052abb2af6f5f47",
-        "source": "https://platform.kimi.com/docs/pricing/chat.md",
-        "source_currency": "CNY"
-      },
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "kimi-k3",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     },
     "reasoning_effort_levels": [
       "low",
@@ -17702,9 +17762,27 @@
       "model": "kimi-k3.1-pro",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-04"
+    }
+  },
+  "moonshot/kimi-k3.1-pro-highspeed": {
+    "cache_creation_input_token_cost": 1.3e-05,
+    "cache_creation_input_token_cost_above_1hr": 2.6e-05,
+    "cache_read_input_token_cost": 1.3e-06,
+    "currency": "USD",
+    "input_cost_per_token": 1.3e-05,
+    "litellm_provider": "moonshot",
+    "mode": "chat",
+    "output_cost_per_token": 6.8e-05,
+    "pricing_source": {
+      "model": "kimi-k3.1-pro-highspeed",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-04"
     }
   },
   "moonshot/moonshot-v1-128k": {
