@@ -17129,17 +17129,17 @@
   },
   "kimi-k2.7-code-highspeed": {
     "cache_creation_input_token_cost": 0.0,
-    "cache_read_input_token_cost": 1.3e-06,
+    "cache_read_input_token_cost": 2.6e-06,
     "currency": "USD",
-    "input_cost_per_token": 6.5e-06,
+    "input_cost_per_token": 1.3e-05,
     "litellm_provider": "moonshot",
     "mode": "chat",
-    "output_cost_per_token": 2.7e-05,
+    "output_cost_per_token": 5.4e-05,
     "pricing_source": {
       "model": "kimi-k2.7-code-highspeed",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source": "Owner directed doubling this exact Kimi highspeed card to align with Qiaoran upstream on 2026-12-04",
       "source_unit": "per_million_tokens",
       "updated_on": "2026-12-04"
     }
@@ -17213,19 +17213,19 @@
     }
   },
   "kimi-k3.1-pro-highspeed": {
-    "cache_creation_input_token_cost": 1.3e-05,
-    "cache_creation_input_token_cost_above_1hr": 2.6e-05,
-    "cache_read_input_token_cost": 1.3e-06,
+    "cache_creation_input_token_cost": 2.6e-05,
+    "cache_creation_input_token_cost_above_1hr": 5.2e-05,
+    "cache_read_input_token_cost": 2.6e-06,
     "currency": "USD",
-    "input_cost_per_token": 1.3e-05,
+    "input_cost_per_token": 2.6e-05,
     "litellm_provider": "moonshot",
     "mode": "chat",
-    "output_cost_per_token": 6.8e-05,
+    "output_cost_per_token": 0.000136,
     "pricing_source": {
       "model": "kimi-k3.1-pro-highspeed",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source": "Owner directed doubling this exact Kimi highspeed card to align with Qiaoran upstream on 2026-12-04",
       "source_unit": "per_million_tokens",
       "updated_on": "2026-12-04"
     }
@@ -17684,17 +17684,17 @@
   },
   "moonshot/kimi-k2.7-code-highspeed": {
     "cache_creation_input_token_cost": 0.0,
-    "cache_read_input_token_cost": 1.3e-06,
+    "cache_read_input_token_cost": 2.6e-06,
     "currency": "USD",
-    "input_cost_per_token": 6.5e-06,
+    "input_cost_per_token": 1.3e-05,
     "litellm_provider": "moonshot",
     "mode": "chat",
-    "output_cost_per_token": 2.7e-05,
+    "output_cost_per_token": 5.4e-05,
     "pricing_source": {
       "model": "kimi-k2.7-code-highspeed",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source": "Owner directed doubling this exact Kimi highspeed card to align with Qiaoran upstream on 2026-12-04",
       "source_unit": "per_million_tokens",
       "updated_on": "2026-12-04"
     }
@@ -17768,19 +17768,19 @@
     }
   },
   "moonshot/kimi-k3.1-pro-highspeed": {
-    "cache_creation_input_token_cost": 1.3e-05,
-    "cache_creation_input_token_cost_above_1hr": 2.6e-05,
-    "cache_read_input_token_cost": 1.3e-06,
+    "cache_creation_input_token_cost": 2.6e-05,
+    "cache_creation_input_token_cost_above_1hr": 5.2e-05,
+    "cache_read_input_token_cost": 2.6e-06,
     "currency": "USD",
-    "input_cost_per_token": 1.3e-05,
+    "input_cost_per_token": 2.6e-05,
     "litellm_provider": "moonshot",
     "mode": "chat",
-    "output_cost_per_token": 6.8e-05,
+    "output_cost_per_token": 0.000136,
     "pricing_source": {
       "model": "kimi-k3.1-pro-highspeed",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner directed manually syncing this exact Kimi card from tnt upstream on 2026-12-04",
+      "source": "Owner directed doubling this exact Kimi highspeed card to align with Qiaoran upstream on 2026-12-04",
       "source_unit": "per_million_tokens",
       "updated_on": "2026-12-04"
     }
