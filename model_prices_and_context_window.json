@@ -3784,6 +3784,12 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
     "rpm": 10,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
@@ -4773,6 +4779,11 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
     "rpm": 10,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
@@ -5009,6 +5020,12 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -6980,6 +6997,12 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
     "rpm": 10,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
@@ -7684,6 +7707,11 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
     "rpm": 10,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
@@ -7920,6 +7948,12 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
