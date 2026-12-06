@@ -3043,6 +3043,7 @@
     "supports_audio_input": false,
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false,
     "tpm": 4000000
   },
@@ -3154,6 +3155,7 @@
     "supports_function_calling": false,
     "supports_prompt_caching": true,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": false,
@@ -3840,6 +3842,7 @@
     ],
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false,
     "tpm": 4000000
   },
@@ -4718,7 +4721,8 @@
     "supported_endpoints": [
       "/v1/audio/speech"
     ],
-    "supports_prompt_caching": false
+    "supports_prompt_caching": false,
+    "supports_speech_metadata": true
   },
   "gemini-3.8-flash-tts": {
     "input_cost_per_token": 5e-07,
@@ -4738,7 +4742,8 @@
     "supported_endpoints": [
       "/v1/audio/speech"
     ],
-    "supports_prompt_caching": false
+    "supports_prompt_caching": false,
+    "supports_speech_metadata": true
   },
   "gemini-3.8-live": {
     "input_cost_per_audio_token": 3e-06,
@@ -6390,6 +6395,7 @@
     "supports_audio_input": false,
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false,
     "tpm": 4000000
   },
@@ -6501,6 +6507,7 @@
     "supports_function_calling": false,
     "supports_prompt_caching": true,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": false,
@@ -7053,6 +7060,7 @@
     ],
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false,
     "tpm": 4000000
   },
@@ -7646,7 +7654,8 @@
     "supported_endpoints": [
       "/v1/audio/speech"
     ],
-    "supports_prompt_caching": false
+    "supports_prompt_caching": false,
+    "supports_speech_metadata": true
   },
   "gemini/gemini-3.8-flash-tts": {
     "input_cost_per_token": 5e-07,
@@ -7666,7 +7675,8 @@
     "supported_endpoints": [
       "/v1/audio/speech"
     ],
-    "supports_prompt_caching": false
+    "supports_prompt_caching": false,
+    "supports_speech_metadata": true
   },
   "gemini/gemini-3.8-live": {
     "input_cost_per_audio_token": 3e-06,
