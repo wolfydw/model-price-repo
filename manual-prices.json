@@ -87,6 +87,19 @@
       "cache_write": 1,
       "cache_read": 0.04
     },
+    "glm-5.1": {
+      "provider": "zai",
+      "targets": [
+        "glm-5.1",
+        "zai/glm-5.1"
+      ],
+      "input": 8,
+      "output": 28,
+      "cache_write": 2,
+      "cache_read": 2,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
+    },
     "glm-5.2": {
       "provider": "zai",
       "targets": [
@@ -95,8 +108,10 @@
       ],
       "input": 8,
       "output": 28,
-      "cache_write": 8,
-      "cache_read": 2
+      "cache_write": 2,
+      "cache_read": 2,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
     },
     "glm-5.3": {
       "provider": "zai",
@@ -106,8 +121,10 @@
       ],
       "input": 8,
       "output": 28,
-      "cache_write": 8,
-      "cache_read": 2
+      "cache_write": 2,
+      "cache_read": 2,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
     },
     "glm-5.3-flash": {
       "provider": "zai",
@@ -117,8 +134,62 @@
       ],
       "input": 0.8,
       "output": 2.8,
-      "cache_write": 0.8,
-      "cache_read": 0.23
+      "cache_write": 0.23,
+      "cache_read": 0.23,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
+    },
+    "glm-5.3-flashx": {
+      "provider": "zai",
+      "targets": [
+        "glm-5.3-flashx",
+        "zai/glm-5.3-flashx"
+      ],
+      "input": 2,
+      "output": 7,
+      "cache_write": 0.5,
+      "cache_read": 0.57,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
+    },
+    "glm-5.3-flashx-legal": {
+      "provider": "zai",
+      "targets": [
+        "glm-5.3-flashx-legal",
+        "zai/glm-5.3-flashx-legal"
+      ],
+      "input": 2,
+      "output": 7,
+      "cache_write": 0.5,
+      "cache_read": 0.57,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
+    },
+    "glm-5.3-prime": {
+      "provider": "zai",
+      "targets": [
+        "glm-5.3-prime",
+        "zai/glm-5.3-prime"
+      ],
+      "input": 16,
+      "output": 56,
+      "cache_write": 0,
+      "cache_read": 4,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
+    },
+    "glm-5.4": {
+      "provider": "zai",
+      "targets": [
+        "glm-5.4",
+        "zai/glm-5.4"
+      ],
+      "input": 8,
+      "output": 28,
+      "cache_write": 2,
+      "cache_read": 2,
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "updated_on": "2026-12-07"
     },
     "hy3": {
       "provider": "hunyuan",
@@ -879,39 +950,6 @@
         }
       ]
     },
-    "glm-5.1": {
-      "cache_read_input_token_cost": 1.3e-06,
-      "currency": "USD",
-      "input_cost_per_token": 6e-06,
-      "litellm_provider": "zai",
-      "max_input_tokens": 200000,
-      "max_output_tokens": 128000,
-      "mode": "chat",
-      "output_cost_per_token": 2.4e-05,
-      "pricing_rules": {
-        "context_tiers": [
-          {
-            "cache_read_input_token_cost": 2e-06,
-            "input_cost_per_token": 8e-06,
-            "min_tokens": 32000,
-            "output_cost_per_token": 2.8e-05
-          }
-        ]
-      },
-      "pricing_source": {
-        "policy": "official_cny_numeric_as_usd_no_fx",
-        "project": "official",
-        "published_currency": "USD",
-        "sha256": "331d47124eb5d8c596e2d88bbae31e660323be2494d5189104b3943cfe56632f",
-        "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-        "source_currency": "CNY"
-      },
-      "source": "https://docs.z.ai/guides/overview/pricing",
-      "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_reasoning": true,
-      "supports_tool_choice": true
-    },
     "kimi-k2.5": {
       "cache_read_input_token_cost": 1e-07,
       "input_cost_per_token": 6e-07,
@@ -1311,39 +1349,6 @@
       "max_output_tokens": 128000,
       "mode": "chat",
       "output_cost_per_token": 5e-06,
-      "source": "https://docs.z.ai/guides/overview/pricing",
-      "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_reasoning": true,
-      "supports_tool_choice": true
-    },
-    "zai/glm-5.1": {
-      "cache_read_input_token_cost": 1.3e-06,
-      "currency": "USD",
-      "input_cost_per_token": 6e-06,
-      "litellm_provider": "zai",
-      "max_input_tokens": 200000,
-      "max_output_tokens": 128000,
-      "mode": "chat",
-      "output_cost_per_token": 2.4e-05,
-      "pricing_rules": {
-        "context_tiers": [
-          {
-            "cache_read_input_token_cost": 2e-06,
-            "input_cost_per_token": 8e-06,
-            "min_tokens": 32000,
-            "output_cost_per_token": 2.8e-05
-          }
-        ]
-      },
-      "pricing_source": {
-        "policy": "official_cny_numeric_as_usd_no_fx",
-        "project": "official",
-        "published_currency": "USD",
-        "sha256": "331d47124eb5d8c596e2d88bbae31e660323be2494d5189104b3943cfe56632f",
-        "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-        "source_currency": "CNY"
-      },
       "source": "https://docs.z.ai/guides/overview/pricing",
       "supports_function_calling": true,
       "supports_prompt_caching": true,

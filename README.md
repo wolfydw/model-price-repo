@@ -8,13 +8,15 @@ The single source is [manual-prices.json](manual-prices.json). Enter prices per 
 
 The publisher filters domestic upstream entries before merging and applies manual prices after every automatic alias, legacy override, field exclusion and cache completion. It removes stale manufacturer peak/context rules from explicitly supplied cards. Future domestic model prices are not automatically introduced. The source date, policy and exact owner model are attached to each generated card.
 
-Unprovided existing domestic cards are frozen in the same file, marked frozen_pending_owner_manual. They retain their existing rates and rules until an owner supplied replacement is available. In particular, kimi-k3 and kimi-k3-1 remain separate exact names; glm-5.1 and kimi-k3 currently retain their frozen existing prices. To replace one, remove its covered targets from frozen_models and add the explicit owner card to models. Adding a price card does not change production model allowlists.
+Unprovided existing domestic cards are frozen in the same file, marked frozen_pending_owner_manual. They retain their existing rates and rules until an owner supplied replacement is available. In particular, kimi-k3 and kimi-k3-1 remain separate exact names. To replace one, remove its covered targets from frozen_models and add the explicit owner card to models. Adding a price card does not change production model allowlists.
 
 The 2026-10-24 owner table contains eleven exact model cards. Kimi K3.1 Pro cache write 13/26 is recorded as default/one-hour TTL. DeepSeek V4 Flash and V4.1 Flash have distinct owner prices, without automatic manufacturer peak multipliers.
 
 On 2026-11-15 the owner approved a twelfth exact card, `deepseek-v4.1-flash-1017`, using the current `deepseek-flash` input / output / cache-write / cache-read prices of 2 / 8 / 1 / 0.04 USD per million tokens. Its bare and `deepseek/` keys use an independent numeric manual entry. Future changes to `deepseek-flash` do not update this snapshot; no automatic inheritance logic was added.
 
 On 2026-12-04 the owner directed a manual sync of six exact Kimi cards from the tnt upstream model-plaza cards. The table records their raw per-token values normalized to USD per million tokens, before the `Kimi官key` group rate of 0.3. `kimi-k3` remains distinct from `kimi-k3-1`; the K2.7 Code cards have no specified one-hour cache-write fee, so that field remains absent. The owner subsequently directed doubling every specified numeric fee on the two exact highspeed cards to align with Qiaoran upstream. The Kimi cards are `kimi-k2.6` (6.5 / 27 / 0 / 1.3 / 0), `kimi-k2.7-code` (6.5 / 27 / 0 / 1.3 / —), `kimi-k2.7-code-highspeed` (13 / 54 / 0 / 2.6 / —), `kimi-k3` (20 / 100 / 2 / 2 / 2), `kimi-k3.1-pro` (13 / 68 / 13 / 1.3 / 26), and `kimi-k3.1-pro-highspeed` (26 / 136 / 26 / 2.6 / 52). Values are input / output / cache-write / cache-read / one-hour cache-write.
+
+On 2026-12-07 the owner approved eight GLM exact-model cards using the highest explicit quote for each of the four fees across Kedaya, tntapi, sourcesdata, and Qiaoran. The values are base USD per million tokens before group multipliers. Each exact model is published under its bare and zai/ catalog keys. The approved glm-5.1 card replaces its former frozen context tiers.
 
 ## Overseas automatic pricing
 

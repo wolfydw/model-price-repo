@@ -9518,36 +9518,22 @@
     ]
   },
   "glm-5.1": {
-    "cache_read_input_token_cost": 1.3e-06,
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
-    "input_cost_per_token": 6e-06,
+    "input_cost_per_token": 8e-06,
     "litellm_provider": "zai",
     "max_input_tokens": 200000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "output_cost_per_token": 2.4e-05,
-    "pricing_rules": {
-      "context_tiers": [
-        {
-          "cache_read_input_token_cost": 2e-06,
-          "input_cost_per_token": 8e-06,
-          "min_tokens": 32000,
-          "output_cost_per_token": 2.8e-05
-        }
-      ]
-    },
+    "output_cost_per_token": 2.8e-05,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": {
-        "policy": "official_cny_numeric_as_usd_no_fx",
-        "project": "official",
-        "published_currency": "USD",
-        "sha256": "331d47124eb5d8c596e2d88bbae31e660323be2494d5189104b3943cfe56632f",
-        "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-        "source_currency": "CNY"
-      },
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "glm-5.1",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -9556,7 +9542,7 @@
     "supports_tool_choice": true
   },
   "glm-5.2": {
-    "cache_creation_input_token_cost": 8e-06,
+    "cache_creation_input_token_cost": 2e-06,
     "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
     "input_cost_per_token": 8e-06,
@@ -9569,9 +9555,9 @@
       "model": "glm-5.2",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -9580,7 +9566,7 @@
     "supports_tool_choice": true
   },
   "glm-5.3": {
-    "cache_creation_input_token_cost": 8e-06,
+    "cache_creation_input_token_cost": 2e-06,
     "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
     "input_cost_per_token": 8e-06,
@@ -9593,9 +9579,9 @@
       "model": "glm-5.3",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -9604,7 +9590,7 @@
     "supports_tool_choice": true
   },
   "glm-5.3-flash": {
-    "cache_creation_input_token_cost": 8e-07,
+    "cache_creation_input_token_cost": 2.3e-07,
     "cache_read_input_token_cost": 2.3e-07,
     "currency": "USD",
     "input_cost_per_token": 8e-07,
@@ -9617,9 +9603,9 @@
       "model": "glm-5.3-flash",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -9627,6 +9613,74 @@
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true
+  },
+  "glm-5.3-flashx": {
+    "cache_creation_input_token_cost": 5e-07,
+    "cache_read_input_token_cost": 5.7e-07,
+    "currency": "USD",
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 7e-06,
+    "pricing_source": {
+      "model": "glm-5.3-flashx",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
+  },
+  "glm-5.3-flashx-legal": {
+    "cache_creation_input_token_cost": 5e-07,
+    "cache_read_input_token_cost": 5.7e-07,
+    "currency": "USD",
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 7e-06,
+    "pricing_source": {
+      "model": "glm-5.3-flashx-legal",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
+  },
+  "glm-5.3-prime": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 4e-06,
+    "currency": "USD",
+    "input_cost_per_token": 1.6e-05,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 5.6e-05,
+    "pricing_source": {
+      "model": "glm-5.3-prime",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
+  },
+  "glm-5.4": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_read_input_token_cost": 2e-06,
+    "currency": "USD",
+    "input_cost_per_token": 8e-06,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 2.8e-05,
+    "pricing_source": {
+      "model": "glm-5.4",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
   },
   "gpt-3.5-turbo": {
     "deprecation_date": "2026-10-23",
@@ -20671,36 +20725,22 @@
     "supports_tool_choice": true
   },
   "zai/glm-5.1": {
-    "cache_read_input_token_cost": 1.3e-06,
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
-    "input_cost_per_token": 6e-06,
+    "input_cost_per_token": 8e-06,
     "litellm_provider": "zai",
     "max_input_tokens": 200000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "output_cost_per_token": 2.4e-05,
-    "pricing_rules": {
-      "context_tiers": [
-        {
-          "cache_read_input_token_cost": 2e-06,
-          "input_cost_per_token": 8e-06,
-          "min_tokens": 32000,
-          "output_cost_per_token": 2.8e-05
-        }
-      ]
-    },
+    "output_cost_per_token": 2.8e-05,
     "pricing_source": {
-      "frozen_on": "2026-11-15",
-      "policy": "frozen_pending_owner_manual",
-      "previous_source": {
-        "policy": "official_cny_numeric_as_usd_no_fx",
-        "project": "official",
-        "published_currency": "USD",
-        "sha256": "331d47124eb5d8c596e2d88bbae31e660323be2494d5189104b3943cfe56632f",
-        "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
-        "source_currency": "CNY"
-      },
-      "source": "Existing price frozen pending an owner supplied replacement"
+      "model": "glm-5.1",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -20709,7 +20749,7 @@
     "supports_tool_choice": true
   },
   "zai/glm-5.2": {
-    "cache_creation_input_token_cost": 8e-06,
+    "cache_creation_input_token_cost": 2e-06,
     "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
     "input_cost_per_token": 8e-06,
@@ -20722,9 +20762,9 @@
       "model": "glm-5.2",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -20733,7 +20773,7 @@
     "supports_tool_choice": true
   },
   "zai/glm-5.3": {
-    "cache_creation_input_token_cost": 8e-06,
+    "cache_creation_input_token_cost": 2e-06,
     "cache_read_input_token_cost": 2e-06,
     "currency": "USD",
     "input_cost_per_token": 8e-06,
@@ -20746,9 +20786,9 @@
       "model": "glm-5.3",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -20757,7 +20797,7 @@
     "supports_tool_choice": true
   },
   "zai/glm-5.3-flash": {
-    "cache_creation_input_token_cost": 8e-07,
+    "cache_creation_input_token_cost": 2.3e-07,
     "cache_read_input_token_cost": 2.3e-07,
     "currency": "USD",
     "input_cost_per_token": 8e-07,
@@ -20770,9 +20810,9 @@
       "model": "glm-5.3-flash",
       "policy": "owner_manual_numeric_as_usd_no_fx",
       "project": "owner_manual",
-      "source": "Owner supplied price table on 2026-10-24; owner approved copying current deepseek-flash prices to deepseek-v4.1-flash-1017 on 2026-11-15",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
       "source_unit": "per_million_tokens",
-      "updated_on": "2026-11-15"
+      "updated_on": "2026-12-07"
     },
     "source": "https://docs.z.ai/guides/overview/pricing",
     "supports_function_calling": true,
@@ -20780,5 +20820,73 @@
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true
+  },
+  "zai/glm-5.3-flashx": {
+    "cache_creation_input_token_cost": 5e-07,
+    "cache_read_input_token_cost": 5.7e-07,
+    "currency": "USD",
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 7e-06,
+    "pricing_source": {
+      "model": "glm-5.3-flashx",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
+  },
+  "zai/glm-5.3-flashx-legal": {
+    "cache_creation_input_token_cost": 5e-07,
+    "cache_read_input_token_cost": 5.7e-07,
+    "currency": "USD",
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 7e-06,
+    "pricing_source": {
+      "model": "glm-5.3-flashx-legal",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
+  },
+  "zai/glm-5.3-prime": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 4e-06,
+    "currency": "USD",
+    "input_cost_per_token": 1.6e-05,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 5.6e-05,
+    "pricing_source": {
+      "model": "glm-5.3-prime",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
+  },
+  "zai/glm-5.4": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_read_input_token_cost": 2e-06,
+    "currency": "USD",
+    "input_cost_per_token": 8e-06,
+    "litellm_provider": "zai",
+    "mode": "chat",
+    "output_cost_per_token": 2.8e-05,
+    "pricing_source": {
+      "model": "glm-5.4",
+      "policy": "owner_manual_numeric_as_usd_no_fx",
+      "project": "owner_manual",
+      "source": "Owner approved the maximum quoted price for each fee across Kedaya, tntapi, sourcesdata, and Qiaoran GLM official-key groups, before group multipliers.",
+      "source_unit": "per_million_tokens",
+      "updated_on": "2026-12-07"
+    }
   }
 }
