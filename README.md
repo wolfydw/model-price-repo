@@ -18,6 +18,8 @@ On 2026-12-04 the owner directed a manual sync of six exact Kimi cards from the 
 
 On 2026-12-07 the owner approved eight GLM exact-model cards using the highest explicit quote for each of the four fees across Kedaya, tntapi, sourcesdata, and Qiaoran. The values are base USD per million tokens before group multipliers. Each exact model is published under its bare and zai/ catalog keys. The approved glm-5.1 card replaces its former frozen context tiers.
 
+On 2026-12-08 the owner applied the same highest-quote policy to the three MiniMax models listed by Kedaya. The fixed standard-tier base prices from Kedaya, tntapi, and sourcesdata are 2.1 / 8.4 / 0 / 0.42 for MiniMax-M3, 1 / 4 / 0 / 0.1 for MiniMax-M3.1-Flash, and 5 / 20 / 0 / 0.3 for MiniMax-M4. The values are input / output / cache-write / cache-read in USD per million tokens before group multipliers. Each card is published under its bare and `minimax/` catalog keys.
+
 ## Overseas automatic pricing
 
 The existing native provider selection, complete-card updates, aliases and GPT pricing overrides remain in config.json. As of 2026-10-25, GPT-6.1 Sol again retains its native pricing tiers above 272K prompt tokens: input/cache rates are 2x and output rates are 1.5x their corresponding base tier, including Standard, Batch, Flex, Priority and Ultrafast. The domestic manual layer has final authority over domestic cards; overseas cards continue automatic synchronization. This change affects future billing after the existing production hot reload and does not recalculate historical charges.

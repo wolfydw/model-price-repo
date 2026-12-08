@@ -221,8 +221,36 @@
       ],
       "input": 2.1,
       "output": 8.4,
-      "cache_write": 2.1,
-      "cache_read": 0.42
+      "cache_write": 0,
+      "cache_read": 0.42,
+      "source": "Owner directed the highest explicit standard-tier quote for each of the four fees across Kedaya, tntapi, and sourcesdata MiniMax official-key groups, before group multipliers.",
+      "updated_on": "2026-12-08"
+    },
+    "minimax-m3.1-flash": {
+      "provider": "minimax",
+      "targets": [
+        "minimax-m3.1-flash",
+        "minimax/minimax-m3.1-flash"
+      ],
+      "input": 1,
+      "output": 4,
+      "cache_write": 0,
+      "cache_read": 0.1,
+      "source": "Owner directed the highest explicit standard-tier quote for each of the four fees across Kedaya, tntapi, and sourcesdata MiniMax official-key groups, before group multipliers.",
+      "updated_on": "2026-12-08"
+    },
+    "minimax-m4": {
+      "provider": "minimax",
+      "targets": [
+        "minimax-m4",
+        "minimax/minimax-m4"
+      ],
+      "input": 5,
+      "output": 20,
+      "cache_write": 0,
+      "cache_read": 0.3,
+      "source": "Owner directed the highest explicit standard-tier quote for each of the four fees across Kedaya, tntapi, and sourcesdata MiniMax official-key groups, before group multipliers.",
+      "updated_on": "2026-12-08"
     },
     "kimi-k3-1": {
       "provider": "moonshot",
