@@ -2955,7 +2955,7 @@
     "output_cost_per_token": 2e-06,
     "rpm": 10,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -3799,7 +3799,7 @@
       "search_context_size_medium": 0.014
     },
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -4471,6 +4471,25 @@
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -4539,6 +4558,25 @@
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -4608,6 +4646,25 @@
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -4719,6 +4776,21 @@
     "output_cost_per_token_batches": 3e-06,
     "output_cost_per_token_flex": 3e-06,
     "output_cost_per_token_priority": 1.08e-05,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1e-06,
+        "input_cost_per_token_batches": 5e-07,
+        "input_cost_per_token_flex": 5e-07,
+        "input_cost_per_token_priority": 1.8e-06,
+        "output_cost_per_audio_token": 1.2e-05,
+        "output_cost_per_token": 1.2e-05,
+        "output_cost_per_token_batches": 6e-06,
+        "output_cost_per_token_flex": 6e-06,
+        "output_cost_per_token_priority": 2.16e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -4740,6 +4812,21 @@
     "output_cost_per_token_batches": 4.5e-06,
     "output_cost_per_token_flex": 4.5e-06,
     "output_cost_per_token_priority": 1.62e-05,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1e-06,
+        "input_cost_per_token_batches": 5e-07,
+        "input_cost_per_token_flex": 5e-07,
+        "input_cost_per_token_priority": 1.8e-06,
+        "output_cost_per_audio_token": 1.8e-05,
+        "output_cost_per_token": 1.8e-05,
+        "output_cost_per_token_batches": 9e-06,
+        "output_cost_per_token_flex": 9e-06,
+        "output_cost_per_token_priority": 3.24e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -4765,7 +4852,7 @@
       "search_context_size_medium": 0.014
     },
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supports_audio_input": true,
     "supports_audio_output": true,
     "supports_function_calling": true,
@@ -4798,7 +4885,7 @@
       "search_context_size_medium": 0.014
     },
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supports_audio_input": true,
     "supports_audio_output": true,
     "supports_function_calling": true,
@@ -5498,6 +5585,64 @@
     "supports_vision": true,
     "tpm": 250000
   },
+  "gemini-live-1": {
+    "cache_read_input_audio_token_cost": 1.5e-07,
+    "cache_read_input_image_token_cost": 5e-08,
+    "cache_read_input_token_cost": 3.75e-08,
+    "gemini_audio_only_live": true,
+    "input_cost_per_audio_token": 3e-06,
+    "input_cost_per_image_token": 1e-06,
+    "input_cost_per_token": 7.5e-07,
+    "input_cost_per_video_token": 1e-06,
+    "litellm_provider": "gemini",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 65536,
+    "mode": "realtime",
+    "output_cost_per_audio_token": 1.2e-05,
+    "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "rpm": 150.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "search_free_requests": {
+      "count": 5000,
+      "period": "month",
+      "shared_group": "gemini-3"
+    },
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-1",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "tpm": 250000.0,
+    "web_search_billing_unit": "per_query"
+  },
   "gemini-live-2.5-flash-native-audio": {
     "deprecation_date": "2026-12-13",
     "gemini_native_audio": true,
@@ -5588,6 +5733,48 @@
     "supports_vision": true,
     "supports_web_search": true,
     "tpm": 8000000
+  },
+  "gemini-live-duplex-1": {
+    "cache_read_input_token_cost": 7.5e-08,
+    "gemini_audio_only_live": true,
+    "input_cost_per_second": 0.0015,
+    "input_cost_per_token": 1.5e-06,
+    "input_cost_per_video_per_second": 0.00025,
+    "litellm_provider": "gemini",
+    "metadata": {
+      "notes": "Session time bills at 0.09 USD per minute for audio and 0.105 USD per minute for audio plus 1 FPS video, modeled as input_cost_per_second plus input_cost_per_video_per_second. Token rates cover thinking tokens only, and cache_read applies to implicit cached thinking input. WebRTC sessions that end with no conversation bill a 15 second minimum once per interaction id."
+    },
+    "mode": "realtime",
+    "output_cost_per_token": 7.5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "rpm": 10.0,
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-duplex-1",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "tpm": 200000.0
   },
   "gemini-nano-banana-2.1": {
     "input_cost_per_token": 1.5e-06,
@@ -5914,6 +6101,20 @@
     "output_cost_per_reasoning_token": 5e-06,
     "output_cost_per_token": 5e-06,
     "output_cost_per_token_batches": 2.5e-06,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 2e-07,
+        "cache_read_input_token_cost_batches": 1e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 2e-06,
+        "input_cost_per_token": 2e-06,
+        "input_cost_per_token_batches": 1e-06,
+        "output_cost_per_reasoning_token": 1e-05,
+        "output_cost_per_token": 1e-05,
+        "output_cost_per_token_batches": 5e-06,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -5961,6 +6162,15 @@
     "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 5e-06,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 2e-06,
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 1e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -6488,7 +6698,7 @@
     "output_cost_per_token": 2e-06,
     "rpm": 10,
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -7152,7 +7362,7 @@
       "search_context_size_medium": 0.014
     },
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
@@ -7588,6 +7798,25 @@
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -7656,6 +7885,25 @@
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -7725,6 +7973,25 @@
     "output_cost_per_token_priority": 6.75e-06,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5e-07,
+        "cache_read_input_token_cost_batches": 7.5e-08,
+        "cache_read_input_token_cost_flex": 7.5e-08,
+        "cache_read_input_token_cost_priority": 2.7e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1.5e-06,
+        "input_cost_per_token_batches": 7.5e-07,
+        "input_cost_per_token_flex": 7.5e-07,
+        "input_cost_per_token_priority": 2.7e-06,
+        "output_cost_per_reasoning_token": 7.5e-06,
+        "output_cost_per_token": 7.5e-06,
+        "output_cost_per_token_batches": 3.75e-06,
+        "output_cost_per_token_flex": 3.75e-06,
+        "output_cost_per_token_priority": 1.35e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -7787,6 +8054,21 @@
     "output_cost_per_token_batches": 3e-06,
     "output_cost_per_token_flex": 3e-06,
     "output_cost_per_token_priority": 1.08e-05,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1e-06,
+        "input_cost_per_token_batches": 5e-07,
+        "input_cost_per_token_flex": 5e-07,
+        "input_cost_per_token_priority": 1.8e-06,
+        "output_cost_per_audio_token": 1.2e-05,
+        "output_cost_per_token": 1.2e-05,
+        "output_cost_per_token_batches": 6e-06,
+        "output_cost_per_token_flex": 6e-06,
+        "output_cost_per_token_priority": 2.16e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -7808,6 +8090,21 @@
     "output_cost_per_token_batches": 4.5e-06,
     "output_cost_per_token_flex": 4.5e-06,
     "output_cost_per_token_priority": 1.62e-05,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 1e-06,
+        "input_cost_per_token_batches": 5e-07,
+        "input_cost_per_token_flex": 5e-07,
+        "input_cost_per_token_priority": 1.8e-06,
+        "output_cost_per_audio_token": 1.8e-05,
+        "output_cost_per_token": 1.8e-05,
+        "output_cost_per_token_batches": 9e-06,
+        "output_cost_per_token_flex": 9e-06,
+        "output_cost_per_token_priority": 3.24e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -7833,7 +8130,7 @@
       "search_context_size_medium": 0.014
     },
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supports_audio_input": true,
     "supports_audio_output": true,
     "supports_function_calling": true,
@@ -7866,7 +8163,7 @@
       "search_context_size_medium": 0.014
     },
     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supports_audio_input": true,
     "supports_audio_output": true,
     "supports_function_calling": true,
@@ -8553,6 +8850,64 @@
     "supports_vision": true,
     "tpm": 250000
   },
+  "gemini/gemini-live-1": {
+    "cache_read_input_audio_token_cost": 1.5e-07,
+    "cache_read_input_image_token_cost": 5e-08,
+    "cache_read_input_token_cost": 3.75e-08,
+    "gemini_audio_only_live": true,
+    "input_cost_per_audio_token": 3e-06,
+    "input_cost_per_image_token": 1e-06,
+    "input_cost_per_token": 7.5e-07,
+    "input_cost_per_video_token": 1e-06,
+    "litellm_provider": "gemini",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 65536,
+    "mode": "realtime",
+    "output_cost_per_audio_token": 1.2e-05,
+    "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "rpm": 150.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "search_free_requests": {
+      "count": 5000,
+      "period": "month",
+      "shared_group": "gemini-3"
+    },
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-1",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "tpm": 250000.0,
+    "web_search_billing_unit": "per_query"
+  },
   "gemini/gemini-live-2.5-flash-preview-native-audio-09-2025": {
     "gemini_native_audio": true,
     "input_cost_per_audio_token": 3e-06,
@@ -8596,6 +8951,48 @@
     "supports_vision": true,
     "supports_web_search": true,
     "tpm": 8000000
+  },
+  "gemini/gemini-live-duplex-1": {
+    "cache_read_input_token_cost": 7.5e-08,
+    "gemini_audio_only_live": true,
+    "input_cost_per_second": 0.0015,
+    "input_cost_per_token": 1.5e-06,
+    "input_cost_per_video_per_second": 0.00025,
+    "litellm_provider": "gemini",
+    "metadata": {
+      "notes": "Session time bills at 0.09 USD per minute for audio and 0.105 USD per minute for audio plus 1 FPS video, modeled as input_cost_per_second plus input_cost_per_video_per_second. Token rates cover thinking tokens only, and cache_read applies to implicit cached thinking input. WebRTC sessions that end with no conversation bill a 15 second minimum once per interaction id."
+    },
+    "mode": "realtime",
+    "output_cost_per_token": 7.5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "rpm": 10.0,
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-duplex-1",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "tpm": 200000.0
   },
   "gemini/gemini-nano-banana-2.1": {
     "input_cost_per_token": 1.5e-06,
@@ -8886,6 +9283,20 @@
     "output_cost_per_reasoning_token": 5e-06,
     "output_cost_per_token": 5e-06,
     "output_cost_per_token_batches": 2.5e-06,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 2e-07,
+        "cache_read_input_token_cost_batches": 1e-07,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 2e-06,
+        "input_cost_per_token": 2e-06,
+        "input_cost_per_token_batches": 1e-06,
+        "output_cost_per_reasoning_token": 1e-05,
+        "output_cost_per_token": 1e-05,
+        "output_cost_per_token_batches": 5e-06,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -8933,6 +9344,15 @@
     "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 5e-06,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 2e-06,
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 1e-05,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -14588,6 +15008,22 @@
     ],
     "regional_processing_uplift_multiplier_eu": 1.1,
     "regional_processing_uplift_multiplier_us": 1.1,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost_above_12hr_above_272k_tokens_ultrafast": 0.00024,
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00012,
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 0.00012,
+        "cache_creation_input_token_cost_ultrafast": 6e-05,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 4.8e-06,
+        "cache_read_input_token_cost_ultrafast": 2.4e-06,
+        "effective_at": "2027-03-01T08:00:00Z",
+        "input_cost_per_token_above_272k_tokens_ultrafast": 9.6e-05,
+        "input_cost_per_token_ultrafast": 4.8e-05,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 0.00036,
+        "output_cost_per_token_ultrafast": 0.00024,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.01,
       "search_context_size_low": 0.01,
@@ -14814,6 +15250,22 @@
     ],
     "regional_processing_uplift_multiplier_eu": 1.1,
     "regional_processing_uplift_multiplier_us": 1.1,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost_above_12hr_above_272k_tokens_ultrafast": 6e-05,
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 3e-05,
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 3e-05,
+        "cache_creation_input_token_cost_ultrafast": 1.5e-05,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 1.2e-06,
+        "cache_read_input_token_cost_ultrafast": 6e-07,
+        "effective_at": "2027-03-01T08:00:00Z",
+        "input_cost_per_token_above_272k_tokens_ultrafast": 2.4e-05,
+        "input_cost_per_token_ultrafast": 1.2e-05,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 9e-05,
+        "output_cost_per_token_ultrafast": 6e-05,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.01,
       "search_context_size_low": 0.01,
